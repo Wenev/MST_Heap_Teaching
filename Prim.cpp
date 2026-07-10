@@ -1,9 +1,9 @@
 #include <stdio.h>
 #include <stdlib.h>
-#define V 8
+#define V 14
 
 int main() {
-	int edges[14][3] = {
+	int edges[V][3] = {
 		{0, 1, 4},
 		{0, 7, 8},
 		{1, 7, 11},
